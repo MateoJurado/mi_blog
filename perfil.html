@@ -1,49 +1,77 @@
 <!DOCTYPE html>
-<html>
+<html lang="es">
     <head>
-     <meta charset="UTF-8">
-     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-     <title>Mi Perfil</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Mi Perfil</title>
+        <link rel="stylesheet" href="estilos.css">
     </head>
     <body>
-       <nav>
-          <ul>
-            <li> <a href="index.html">INICIO</a></li>
-            <li> <a href="educación.html">Educación</a></li>
-            <li> <a href="experiencia.html">Experiencia</a></li>
-            <li> <a>Perfil</a></li>
-            <li> <a href="contacto.html">Contacto</a></li>
-          </ul>
-       </nav>
-       <h1>Perfil Personal</h1>
-       <hr>
-       
-       <h2>Datos Generales</h2>
-        <div style="text-align: center; margin-top: 15px;">
-            <img src="yo.jpg" alt="Logo Yo" width="300">
+        <nav>
+            <ul>
+                <li> <a href="index.html">Inicio</a></li>
+                <li> <a href="educación.html">Educación</a></li>
+                <li> <a href="experiencia.html">Experiencia</a></li>
+                <li> <a href="#" class="activo">Perfil</a></li>
+                <li> <a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+
+        <h1>Perfil Personal</h1>
+        <hr>
+        
+        <div class="perfil" style="text-align: center; margin-bottom: 40px;">
+            <img src="yo.jpg" alt="Foto de Perfil" width="200" style="border-radius: 50%; margin-bottom: 20px; box-shadow: 0 4px 15px rgba(0,0,0,0.1);">
+            <h2 style="margin-bottom: 15px;">Datos Generales</h2>
+            <p><strong>Edad:</strong> 23 años</p>
+            <p><strong>Sexo:</strong> Masculino</p>
+            <p><strong>Estado Civil:</strong> Soltero</p>
         </div>
-       <ul>
-           <li><strong>Edad:</strong> 23 años</li>
-           <li><strong>Sexo:</strong> Masculino</li>
-           <li><strong>Estado Civil:</strong> Soltero</li>
-       </ul>
 
-       <h2>Biografía</h2>
-       <p style="line-height: 1.6; text-align: justify; max-width: 800px;">
-           Soy un joven activo, espontáneo, alegre, proactivo, honesto y por sobre todo respetuoso, atento y trabajador. 
-           Cuento con grandes deseos de poner en práctica todo lo aprendido hasta el momento en mi vida académica y laboral. 
-           Me considero una persona con inmensas ganas de seguir forjando mi futuro a través de mis estudios universitarios en Negocios Digitales, 
-           superándome día a día. Además, tengo una gran facilidad para adaptarme, trabajar en equipo bajo presión y transmitir de manera 
-           positiva los conocimientos que adquiero en mis diversas experiencias.
-       </p>
+        <h2>Biografía</h2>
+        <div class="perfil" style="max-width: 800px; margin-bottom: 50px;">
+            <p style="text-align: justify;">
+                Soy un joven activo, espontáneo, alegre, proactivo, honesto y por sobre todo respetuoso, atento y trabajador. 
+                Cuento con grandes deseos de poner en práctica todo lo aprendido hasta el momento en mi vida académica y laboral. 
+                Me considero una persona con inmensas ganas de seguir forjando mi futuro a través de mis estudios universitarios en Negocios Digitales, 
+                superándome día a día. Además, tengo una gran facilidad para adaptarme, trabajar en equipo bajo presión y transmitir de manera 
+                positiva los conocimientos que adquiero en mis diversas experiencias.
+            </p>
+        </div>
 
-       <h2>Competencias y Habilidades</h2>
-       <ul>
-           <li>Trabajo en equipo y liderazgo.</li>
-           <li>Resolución de problemas e innovación.</li>
-           <li>Capacidad de escucha y comunicación asertiva.</li>
-           <li>Capacidad de adaptación y organización.</li>
-           <li>Orientación al logro de resultados e investigación.</li>
-       </ul>
+        <div class="galeria-perfil">
+            
+            <div class="columna-foto">
+                <img src="mama.jpg" alt="Mi Mamá">
+                <div class="perfil caja-texto">
+                    <p>Me gusta mucho los paseos en familia, compartir mucho con mi madre la cual se llama Mónica.</p>
+                </div>
+            </div>
+
+            <div class="columna-foto">
+                <img src="trabajo.jpg" alt="Mi Trabajo">
+                <div class="perfil caja-texto">
+                    <p>Actualmente trabajo en Mc'Donalds, trabajo meido tiempo y principalmente trabajo para pagar mis estudios.</p>
+                </div>
+            </div>
+
+        </div>
+
+        <h2>Competencias y Habilidades</h2>
+        <ul>
+            <li><strong>Trabajo en equipo y liderazgo</strong></li>
+            <li><strong>Resolución de problemas e innovación</strong></li>
+            <li><strong>Capacidad de escucha y comunicación asertiva</strong></li>
+            <li><strong>Capacidad de adaptación y organización</strong></li>
+            <li><strong>Orientación al logro de resultados e investigación</strong></li>
+        </ul>
+
+        <div style="text-align: center; margin-bottom: 60px;">
+            <a href="experiencia.html" class="boton">Ver mi Experiencia</a>
+        </div>
+
+        <footer>
+            <p>Programando 😎 y CSS-2026</p>
+        </footer>
     </body>
 </html>
