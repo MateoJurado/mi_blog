@@ -1,47 +1,81 @@
 <!DOCTYPE html>
-<html>
+<html lang="es">
     <head>
-     <meta charset="UTF-8">
-     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-     <title>Contacto</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Contacto</title>
+        <link rel="stylesheet" href="estilos.css">
     </head>
     <body>
-       <nav>
-          <ul>
-            <li> <a href="index.html">INICIO</a></li>
-            <li> <a href="educación.html">Educación</a></li>
-            <li> <a href="experiencia.html">Experiencia</a></li>
-            <li> <a href="perfil.html">Perfil</a></li>
-            <li> <a>Contacto</a></li>
-          </ul>
-       </nav>
-       <h1>Información de Contacto</h1>
-       <hr>
-       
-       <h2>¿Cómo contactarme?</h2>
-       <p style="line-height: 1.6;">
-           Si deseas ponerte en contacto conmigo, puedes hacerlo a través de los siguientes medios:
-       </p>
+        <nav>
+            <ul>
+                <li> <a href="index.html">Inicio</a></li>
+                <li> <a href="educación.html">Educación</a></li>
+                <li> <a href="experiencia.html">Experiencia</a></li>
+                <li> <a href="perfil.html">Perfil</a></li>
+                <li> <a href="#" class="activo">Contacto</a></li>
+            </ul>
+        </nav>
 
-       <ul>
-           <li><strong>Correo Electrónico:</strong> mateorj2002@hotmail.com</li>
-           <li><strong>Teléfono Celular:</strong> 0969091304 / 2836306</li>
-           <li><strong>Dirección:</strong> La Cuesta y Av. General Rumiñahui, Conjunto Paseo del Sol 1, Casa 16 (Quito / Sangolquí).</li>
-       </ul>
+        <h1>Información de Contacto</h1>
+        <hr>
+        
+        <!-- Tarjeta con tus datos directos -->
+        <h2>¿Cómo contactarme?</h2>
+        <div class="perfil" style="text-align: center; margin-bottom: 50px;">
+            <p style="margin-bottom: 20px; font-size: 1.1rem;">
+                Si deseas ponerte en contacto conmigo, puedes hacerlo a través de los siguientes medios:
+            </p>
+            <p><strong>Correo Electrónico:</strong> mateorj2002@hotmail.com</p>
+            <p><strong>Teléfono Celular:</strong> 0969091304 / 2836306</p>
+            <p><strong>Dirección:</strong> La Cuesta y Av. General Rumiñahui, Conjunto Paseo del Sol 1, Casa 16 (Quito / Sangolquí).</p>
+        </div>
 
-       <h2>Referencias Profesionales</h2>
-       <ul>
-           <li>
-               <strong>Carlos Jurado</strong><br>
-               Cargo: Gerente en Agrointegsa SA (Quito)<br>
-               Teléfono: 0995508289
-           </li>
-           <br>
-           <li>
-               <strong>Ing. Myriam Morales</strong><br>
-               Cargo: Contadora General en Amagraet SA (Quito)<br>
-               Teléfono: 0996...
-           </li>
-       </ul>
+        <!-- El "plus": Un formulario rápido combinado con tus estilos -->
+        <h2>Envíame un Mensaje</h2>
+        <div class="perfil contenedor-formulario">
+            <form action="#" method="POST">
+                <div class="grupo-formulario">
+                    <label for="nombre">Nombre Completo:</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Ej. Mateo Jurado" required>
+                </div>
+                <div class="grupo-formulario">
+                    <label for="correo">Correo Electrónico:</label>
+                    <input type="email" id="correo" name="correo" placeholder="tu_correo@ejemplo.com" required>
+                </div>
+                <div class="grupo-formulario">
+                    <label for="mensaje">Mensaje:</label>
+                    <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribe tu mensaje aquí..." required></textarea>
+                </div>
+                <div style="text-align: center; margin-top: 25px;">
+                    <button type="submit" class="boton" style="border: none; cursor: pointer;">Enviar Mensaje</button>
+                </div>
+            </form>
+        </div>
+
+        <!-- Tus referencias estructuradas como tarjetas -->
+        <h2>Referencias Profesionales</h2>
+        <ul>
+            <li>
+                <strong>Carlos Jurado</strong>
+                Cargo: Gerente en Agrointegsa SA (Quito)<br>
+                <p style="margin-top: 10px;">Teléfono: 0995508289</p>
+            </li>
+            
+            <li>
+                <strong>Ing. Myriam Morales</strong>
+                Cargo: Contadora General en Amagraet SA (Quito)<br>
+                <p style="margin-top: 10px;">Teléfono: 0996...</p>
+            </li>
+        </ul>
+
+        <!-- Botón para regresar al inicio y cerrar el ciclo de la página -->
+        <div style="text-align: center; margin-bottom: 60px;">
+            <a href="index.html" class="boton">Volver al Inicio</a>
+        </div>
+
+        <footer>
+            <p>Programando 😎 y CSS-2026</p>
+        </footer>
     </body>
 </html>
